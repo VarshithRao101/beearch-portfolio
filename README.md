@@ -6,4 +6,6 @@ An architectural concept in Bengaluru, India. Follow the house from its garden e
 
 Scroll through the chapters or open **Watch Film** for the 32-second edit with music. The player offers an optional 4K version.
 
+Invited guests can open **Find My House** on the portfolio and sign in with the details on their invitation.
+
 Architectural visualization by TRNT BEE.
